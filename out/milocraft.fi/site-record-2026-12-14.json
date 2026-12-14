@@ -1,0 +1,123 @@
+{
+  "captured_at": "2026-12-14",
+  "source": "Atarim WordPress MCP (read-only)",
+  "atarim": {
+    "workspace": { "id": 60855, "name": "Domainkeskus" },
+    "site_uuid": "18e2c031-8c9e-424c-b0c0-c3948e199933",
+    "name": "Milocraft - Hydrauliikkakomponenttien maahantuoja ja myyjä - Milocraft Oy",
+    "url": "https://milocraft.fi",
+    "is_wordpress_site": true,
+    "atarim_plugin_connected": true,
+    "wordpress_mcp_reachable": true,
+    "status": "Pending",
+    "task_count": 0,
+    "page_count": 1,
+    "reports_count": 0,
+    "created_at": "2026-12-14T07:22:30+00:00"
+  },
+  "site_info": {
+    "name": "Milocraft Oy",
+    "description": "Suomalainen yksityisomisteinen hydrauliikka-alan komponentteja myyvä yritys Espoon Suomenojalla.",
+    "url": "https://milocraft.fi",
+    "wpurl": "https://milocraft.fi",
+    "admin_email": "sivusto-yllapito@mmd.net",
+    "charset": "UTF-8",
+    "language": "fi",
+    "version": "7.1.5"
+  },
+  "core_status": {
+    "wordpress": {
+      "version": "7.1.5",
+      "latest_version": "7.2",
+      "update_available": true,
+      "update_type": "minor",
+      "automatic_updates_enabled": false,
+      "language": "fi"
+    },
+    "php": {
+      "version": "8.3.37",
+      "recommended_minimum": "7.4",
+      "is_supported_by_wp": true,
+      "memory_limit": "256M",
+      "max_execution_time": 60
+    },
+    "database": {
+      "server_version": "10.11.18",
+      "server_type": "MariaDB",
+      "server_info": "10.11.18-MariaDB-ubu2404",
+      "charset": "utf8mb4",
+      "collate": "utf8mb4_swedish_ci"
+    },
+    "multisite": { "is_multisite": false, "is_main_site": true, "site_count": 1, "network_id": 0 }
+  },
+  "plugins": {
+    "total": 17,
+    "active": 17,
+    "updates_available": 5,
+    "items": [
+      { "slug": "atarim-visual-collaboration", "name": "Atarim - AI Agency & MCP Server for WordPress", "version": "5.2.2", "author": "Atarim", "status": "active", "update_available": false, "new_version": "" },
+      { "slug": "be-subpages-widget", "name": "BE Subpages Widget", "version": "1.7", "author": "Bill Erickson", "status": "active", "update_available": false, "new_version": "" },
+      { "slug": "classic-editor", "name": "Classic Editor", "version": "1.7.0", "author": "WordPress Contributors", "status": "active", "update_available": false, "new_version": "" },
+      { "slug": "complianz-gdpr", "name": "Complianz | GDPR/CCPA Cookie Consent", "version": "7.5.9", "author": "Complianz", "status": "active", "update_available": false, "new_version": "" },
+      { "slug": "contact-form-7", "name": "Contact Form 7", "version": "6.2.6", "author": "Rock Lobster Inc.", "status": "active", "update_available": false, "new_version": "" },
+      { "slug": "email-address-encoder", "name": "Email Address Encoder", "version": "1.0.25", "author": "Till Krüss", "status": "active", "update_available": false, "new_version": "" },
+      { "slug": "enable-media-replace", "name": "Enable Media Replace", "version": "5.0.0", "author": "ShortPixel", "status": "active", "update_available": true, "new_version": "5.0.1" },
+      { "slug": "flamingo", "name": "Flamingo", "version": "2.6.4", "author": "Rock Lobster Inc.", "status": "active", "update_available": false, "new_version": "" },
+      { "slug": "genesis-columns-advanced", "name": "Genesis Columns Advanced", "version": "2.0.5", "author": "Nick Diego", "status": "active", "update_available": false, "new_version": "" },
+      { "slug": "genesis-connect-woocommerce", "name": "Genesis Connect for WooCommerce", "version": "1.1.2", "author": "StudioPress", "status": "active", "update_available": false, "new_version": "" },
+      { "slug": "genesis-widget-column-classes", "name": "Genesis Widget Column Classes", "version": "1.3.1", "author": "Jory Hogeveen", "status": "active", "update_available": false, "new_version": "" },
+      { "slug": "ml-slider", "name": "MetaSlider Slideshow", "version": "3.114.1", "author": "MetaSlider", "status": "active", "update_available": true, "new_version": "3.115.0" },
+      { "slug": "user-role-editor", "name": "User Role Editor", "version": "4.68", "author": "Vladimir Garagulya", "status": "active", "update_available": false, "new_version": "" },
+      { "slug": "woocommerce", "name": "WooCommerce", "version": "11.3.1", "author": "Automattic", "status": "active", "update_available": true, "new_version": "11.3.2" },
+      { "slug": "woo-update-manager", "name": "WooCommerce.com Update Manager", "version": "1.0.3", "author": "Automattic", "status": "active", "update_available": false, "new_version": "" },
+      { "slug": "wp-media-folder", "name": "WP Media folder", "version": "6.3.1", "author": "Joomunited", "status": "active", "update_available": true, "new_version": "6.3.2" },
+      { "slug": "wordpress-seo", "name": "Yoast SEO", "version": "28.9", "author": "Team Yoast", "status": "active", "update_available": true, "new_version": "29.0" }
+    ]
+  },
+  "themes": {
+    "total": 3,
+    "items": [
+      { "stylesheet": "monochrome-pro", "name": "Monochrome Pro", "version": "1.0.1", "author": "StudioPress", "status": "active", "is_child_theme": true, "parent": "genesis", "is_block_theme": false, "update_available": false },
+      { "stylesheet": "genesis", "name": "Genesis", "version": "3.6.2", "author": "StudioPress", "status": "inactive", "is_child_theme": false, "parent": "", "is_block_theme": false, "update_available": false },
+      { "stylesheet": "twentytwentyfive", "name": "Twenty Twenty-Five", "version": "1.5", "author": "the WordPress team", "status": "inactive", "is_child_theme": false, "parent": "", "is_block_theme": true, "update_available": false }
+    ]
+  },
+  "users": {
+    "total": 3,
+    "items": [
+      { "id": 10, "login": "kotisivupalvelu", "display_name": "kotisivupalvelu", "email": "kotisivupalvelu@domainkeskus.com", "roles": ["administrator"], "registered": "2026-12-02 12:28:16", "post_count": 0 },
+      { "id": 6, "login": "milocrafttuulikki", "display_name": "Milocraft", "email": "tuulikki.jalli@milocraft.fi", "roles": ["shop_manager"], "registered": "2019-08-27 11:00:16", "post_count": 13 },
+      { "id": 5, "login": "milocraftchristian", "display_name": "Milocraft", "email": "christian.knappe@milocraft.fi", "roles": ["shop_manager"], "registered": "2019-08-27 10:59:35", "post_count": 0 }
+    ]
+  },
+  "settings": {
+    "general": {
+      "blogname": "Milocraft Oy",
+      "blogdescription": "Suomalainen yksityisomisteinen hydrauliikka-alan komponentteja myyvä yritys Espoon Suomenojalla.",
+      "admin_email": "sivusto-yllapito@mmd.net",
+      "siteurl": "https://milocraft.fi",
+      "home": "https://milocraft.fi",
+      "locale": "fi",
+      "timezone_string": "Europe/Helsinki",
+      "gmt_offset": "2",
+      "date_format": "j.n.Y",
+      "time_format": "H:i",
+      "start_of_week": 1
+    },
+    "reading": {
+      "show_on_front": "page",
+      "page_on_front": 25,
+      "page_for_posts": 0,
+      "posts_per_page": 20,
+      "posts_per_rss": 10,
+      "rss_use_excerpt": false,
+      "search_engine_visible": true
+    },
+    "permalinks": { "permalink_structure": "/%postname%/", "category_base": "", "tag_base": "" }
+  },
+  "post_types": [
+    { "slug": "post", "label": "Artikkelit", "public": true, "hierarchical": false, "built_in": true },
+    { "slug": "page", "label": "Sivut", "public": true, "hierarchical": true, "built_in": true },
+    { "slug": "product", "label": "Tuotteet", "public": true, "hierarchical": false, "built_in": false }
+  ]
+}
