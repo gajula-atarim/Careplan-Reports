@@ -1,0 +1,19 @@
+Plugin Name,Slug,Installed Version,Status,Update Available,New Version,Requires License,Notes
+Atarim - AI Agency & MCP Server for WordPress,atarim-visual-collaboration,5.2.2,active,No,,Yes,Licence key stored (avc_license)
+BE Subpages Widget,be-subpages-widget,1.7,active,No,,No,Closed on wordpress.org 2024-09-27 (author request) - abandoned
+Classic Editor,classic-editor,1.7.0,active,No,,No,
+Complianz | GDPR/CCPA Cookie Consent,complianz-gdpr,7.5.9,active,No,,No,Free edition
+Contact Form 7,contact-form-7,6.2.6,active,No,,No,
+Email Address Encoder,email-address-encoder,1.0.25,active,No,,No,
+Enable Media Replace,enable-media-replace,5.0.1,active,No,,No,Updated 14-12-2026
+Flamingo,flamingo,2.6.4,active,Yes,2.7.0,No,New release 15-12-2026
+Genesis Columns Advanced,genesis-columns-advanced,2.0.5,active,No,,No,No release since 23-06-2024; tested only to WP 6.1.17
+Genesis Connect for WooCommerce,genesis-connect-woocommerce,1.1.2,active,No,,No,Tested only to WP 7.0.9
+Genesis Widget Column Classes,genesis-widget-column-classes,1.3.1,active,No,,No,
+JetBackup,backup,3.1.25.1.5,active,No,,No,Backup tooling
+MetaSlider Slideshow,ml-slider,3.115.0,active,Yes,3.116.0,No,New release 15-12-2026; free edition
+User Role Editor,user-role-editor,4.68,active,No,,No,
+WooCommerce,woocommerce,11.3.2,active,No,,No,Updated 14-12-2026
+WooCommerce.com Update Manager,woo-update-manager,1.0.3,active,No,,No,Not on wordpress.org; manages Woo.com subscription updates (no paid Woo extensions installed)
+WP Media Folder,wp-media-folder,6.3.2,active,No,,Yes,Commercial (Joomunited); licence token stored (wpmf_license_token); not on wordpress.org
+Yoast SEO,wordpress-seo,29.0,active,Yes,29.1,No,New release 14-12-2026; free edition
